@@ -2,7 +2,7 @@
 layout: legal.njk
 permalink: privacy.html
 pageId: privacy
-title: Privacy policy — ÚIR Consulting
+title: Privacy policy - ÚIR Consulting
 heading: Privacy policy
 description: How ÚIR Consulting Ltd handles personal data on this website and in email correspondence, and your UK GDPR rights.
 ---
